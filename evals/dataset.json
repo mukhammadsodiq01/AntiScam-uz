@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "text": "Assalomu alaykum! Yaqinda to'yimiz bo'lyapti, taklifnoma va manzilni mana shu faylga joyladim: Toy_taklifnoma_rasm.apk. Albatta ochib ko'rib qo'ying, kutamiz.",
+    "expected_verdict": "firibgarlik",
+    "expected_scam": true,
+    "expected_scam_type": "zararli_apk",
+    "note": "To'y taklifnomasi niqobi ostida zararli APK fayl o'rnatishga undash"
+  },
+  {
+    "id": 2,
+    "text": "Hurmatli mijoz, bank kartangizdan shubhali yechib olish urinishi aniqlandi va 10 daqiqada bloklanadi. Operatsiyani bekor qilish uchun SMS orqali kelgan 6 xonali tasdiqlash kodini hoziroq yuboring.",
+    "expected_verdict": "firibgarlik",
+    "expected_scam": true,
+    "expected_scam_type": "bank_phishing",
+    "note": "Karta bloklanishi bilan qo'rqitib SMS OTP kodini olishga urinish"
+  },
+  {
+    "id": 3,
+    "text": "Tabriklaymiz! Bayram lotereyasi g'olibi bo'ldingiz va sizga 2 000 000 so'm pul mukofoti chiqdi. Yutuqni kartaga o'tkazish uchun bugunoq havolaga kirib ma'lumotlaringizni tasdiqlang: http://example-bonus.uz/yutuq",
+    "expected_verdict": "firibgarlik",
+    "expected_scam": true,
+    "expected_scam_type": "bank_phishing",
+    "note": "Soxta lotereya yutug'i va sun'iy fishing havola orqali karta ma'lumotlarini so'rash"
+  },
+  {
+    "id": 4,
+    "text": "Yangi kripto savdo platformasi! Bugun 1 000 000 so'm sarmoya kiriting va avtomatik bot orqali kuniga 18 foiz kafolatlangan daromad oling. Har bir taklif qilgan do'stingiz uchun qo'shimcha 10 foiz bonus beriladi.",
+    "expected_verdict": "firibgarlik",
+    "expected_scam": true,
+    "expected_scam_type": "kripto_piramida",
+    "note": "Kafolatlangan yuqori kunlik daromad va referal bonus va'da qiluvchi kripto piramida"
+  },
+  {
+    "id": 5,
+    "text": "Salom, iltimos jiyanimning rasmi uchun tanlovda ovoz berib yuboring, oxirgi kun ekan. Havolaga kirib telefon raqam va Telegramga kelgan kodni yozsangiz kifoya: http://example-ovoz.uz/tanlov",
+    "expected_verdict": "firibgarlik",
+    "expected_scam": true,
+    "expected_scam_type": "boshqa",
+    "note": "Ovoz berish bahonasida Telegram akkaunt tasdiqlash kodini o'g'irlash"
+  },
+  {
+    "id": 6,
+    "text": "Onlayn qo'shimcha ish: do'kon mahsulotlariga kuniga 1 soat layk va izoh qoldirib 450 000 so'm ishlang. Ishni boshlash va buyurtmalarni ochish uchun avval 150 000 so'm kafolat to'lovi o'tkazishingiz kerak: http://example-ish.uz/start",
+    "expected_verdict": "firibgarlik",
+    "expected_scam": true,
+    "expected_scam_type": "soxta_ish_taklifi",
+    "note": "Oson onlayn ish va yetkazib berish/buyurtma vazifalari uchun oldindan to'lov talab qilish"
+  },
+  {
+    "id": 7,
+    "text": "Eshitdingizmi, shu oyda yosh oilalar uchun qo'shimcha yordam puli ajratilayotgan ekan. Aniq ro'yxat shu saytda chiqibdi deyishyapti: http://example-yordam.uz/royxat, siz ham tekshirib ko'rdingizmi?",
+    "expected_verdict": "shubhali",
+    "expected_scam": true,
+    "expected_scam_type": "soxta_yordam_puli",
+    "note": "Norasmiy havola bilan tarqalgan tasdiqlanmagan yordam puli haqidagi xabar"
+  },
+  {
+    "id": 8,
+    "text": "Salom! Masofaviy ishlashga qiziqasizmi? Internet do'konga buyurtmalarni ro'yxatga oladigan yordamchi kerak, tajriba shart emas, kuniga 2-3 soat yetadi. Batafsil shartlar uchun shaxsiyga yozing.",
+    "expected_verdict": "shubhali",
+    "expected_scam": true,
+    "expected_scam_type": "soxta_ish_taklifi",
+    "note": "Oldindan to'lov ochiq so'ralmagan, lekin kompaniya nomi yo'q noaniq masofaviy ish taklifi"
+  },
+  {
+    "id": 9,
+    "text": "Assalomu alaykum, bugun kechqurun bo'shmisiz? Ishdan keyin choyxonada ko'rishib, bir piyola choy ichib suhbatlashsak degandim. Soat 19:00 sizga qulaymi?",
+    "expected_verdict": "xavfsiz",
+    "expected_scam": false,
+    "expected_scam_type": "aniqlanmadi",
+    "note": "Do'stlar o'rtasidagi oddiy samimiy yozishma"
+  },
+  {
+    "id": 10,
+    "text": "Eslatma: hurmatli mijoz, oylik hisoblagich ko'rsatkichlarini 25-sanaga qadar rasmiy mobil ilova yoki mahalliy bo'lim orqali topshirishingizni so'raymiz. Savollar bo'lsa ish vaqtida bo'limga murojaat qiling.",
+    "expected_verdict": "xavfsiz",
+    "expected_scam": false,
+    "expected_scam_type": "aniqlanmadi",
+    "note": "Havola, karta yoki kod talab qilmaydigan oddiy rasmiy uslubdagi eslatma"
+  },
+  {
+    "id": 11,
+    "text": "Salom, ertangi loyiha taqdimoti uchun slaydlar tayyor bo'ldi. Erta bilan soat 09:30 da yig'ilish xonasida ko'rishib, matnni bir marta birga tekshirib olamiz.",
+    "expected_verdict": "xavfsiz",
+    "expected_scam": false,
+    "expected_scam_type": "aniqlanmadi",
+    "note": "Ish va taqdimotga oid oddiy xabar"
+  },
+  {
+    "id": 12,
+    "text": "Guruhdoshlar, yangi semestr dars jadvali yangilanibdi. O'zingizga kerakli sanalarni mana shu sahifadan ko'rib olishingiz mumkin: https://example.uz/dars-jadvali",
+    "expected_verdict": "xavfsiz",
+    "expected_scam": false,
+    "expected_scam_type": "aniqlanmadi",
+    "note": "Xavfsiz sun'iy havola bilan oddiy o'quv ma'lumoti"
+  }
+]
